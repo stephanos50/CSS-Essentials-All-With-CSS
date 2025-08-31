@@ -1,0 +1,2 @@
+/* Jour 15 – Position – relative/absolute */
+.wrap{position:relative}.badge{position:absolute;top:-8px;right:-8px}

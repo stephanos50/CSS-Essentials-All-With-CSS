@@ -1,0 +1,2 @@
+/* Jour 34 – Variables CSS */
+:root{--accent:#1e90ff} .btn{background:var(--accent);color:#fff;padding:.6rem 1rem;border-radius:.6rem}

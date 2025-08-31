@@ -1,0 +1,2 @@
+/* Jour 25 – Mini‑projet : galerie flex */
+.gallery{display:flex;flex-wrap:wrap;gap:8px} .gallery img{max-width:100%;flex:1 1 200px}

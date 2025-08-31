@@ -1,0 +1,2 @@
+/* Jour 35 – Transitions */
+.btn{transition:transform .2s ease, background .2s ease} .btn:hover{transform:translateY(-2px)}

@@ -1,0 +1,2 @@
+/* Jour 37 – Animations CSS */
+@keyframes pop{0%{transform:scale(.9)}100%{transform:scale(1)}} .badge{animation:pop .3s ease-out}

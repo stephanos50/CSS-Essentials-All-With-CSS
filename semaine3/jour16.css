@@ -1,0 +1,2 @@
+/* Jour 16 – Position – fixed & sticky */
+header{position:sticky;top:0;background:#fff} .fixed{position:fixed;bottom:16px;right:16px}

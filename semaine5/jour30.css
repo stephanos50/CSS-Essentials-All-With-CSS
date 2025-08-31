@@ -1,0 +1,2 @@
+/* Jour 30 – Mini‑projet : maquette grid */
+header{grid-area:header} main{grid-area:main} footer{grid-area:footer} .layout{display:grid;grid-template: 'header' auto 'main' 1fr 'footer' auto / 1fr;}

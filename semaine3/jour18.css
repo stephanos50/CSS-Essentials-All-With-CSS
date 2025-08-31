@@ -1,0 +1,2 @@
+/* Jour 18 – Float & clear */
+.float{float:left;width:50%} .clearfix::after{content:"";display:block;clear:both}

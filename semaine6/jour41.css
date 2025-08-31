@@ -1,0 +1,2 @@
+/* Jour 41 – Accessibilité visuelle */
+:focus-visible{outline:3px solid #1e90ff} @media (prefers-reduced-motion:reduce){*{animation:none;transition:none}}

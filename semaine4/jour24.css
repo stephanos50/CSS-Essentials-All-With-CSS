@@ -1,0 +1,2 @@
+/* Jour 24 – Flexbox – éléments */
+.item{flex:1 1 200px; order:0} .item.primary{order:-1}

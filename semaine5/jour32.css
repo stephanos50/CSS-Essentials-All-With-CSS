@@ -1,0 +1,3 @@
+/* Jour 32 – Sélecteurs avancés 1 */
+/* Sélecteurs avancés */
+nav a[href^="http"]{text-decoration:underline} ul > li + li{margin-top:6px}

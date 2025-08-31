@@ -1,0 +1,2 @@
+/* Jour 09 – Bordures & arrondis */
+.card{border:1px solid #ddd; border-radius:12px; padding:16px;}
